@@ -1,0 +1,19 @@
+[build-system]
+requieres = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+Nombre = "caida-libre-autogiro"
+Versión = "0.0"
+Descripción = "Herramienta para estimar tiempos de caida,
+ velocidades terminales, coeficientes de arrastre y coeficientes
+ de sustentación de un cuerpo en caída libre acoplado
+ a un sistema de autogiro  "
+readme = "README.md"
+Autor = [
+	{name = "García Ibarra Diego"}
+]
+requieres-python = ">=3.9"
+dependencias = [
+	"numpy"
+	"matplotlib"
+]
